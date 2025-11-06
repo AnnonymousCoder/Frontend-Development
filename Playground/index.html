@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="author" content="Matthew Mwangi"/>
+        <meta name="description" content="Website used to learn Frontend Development hence the Playground name."/>
+        <title>Playground Home</title>
+        <link rel="stylesheet" href=".\style\index.css"/>
+
+        <!-- defer (a boolean attribute) waits for the page's html to fully load before loading in the js script to avoid errors-->
+        <script src=".\script\index.js" defer></script> 
+    </head>
+    <body>
+        <h1>Welcome to the Playground <span lang="ja">&quot; 遊び場 &quot;</span></h1>
+        <p>
+            <a href="https://www.lipsum.com/" title="Link to Lorem Ipsum site"><strong><em>Lorem Ipsum</em></strong></a> is simply dummy text of the printing and typesetting industry.
+             Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
+             It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. 
+             It was 
+             <a href="https://www.google.com/search?q=popularised+meaning&rlz=1C1RXQR_enUS1044US1044&oq=popularised+meaning&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDc4MzlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8" title="Link to word definition">
+                <strong><em>popularised</em></strong>
+            </a> 
+            in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum
+        </p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5n9F85FIEZbY9qlqz5fcCjD3rn-Wj2c2ewA&s" alt="picture of a playground"/>
+        <h2>Types of HTML5 Lists</h2>
+        <h3>Unordered List</h3>
+        <ul>
+            <li>Milk</li>
+            <li>Honey</li>
+            <li>Bagels</li>
+        </ul>
+        <h3>Ordered List</h3>
+        <ol>
+            <li>HTML5</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+        <h3>Description List</h3>
+        <dl>
+            <dt>HTML5</dt>
+            <dd>Signifies the fifth and latest major revision of the Hypertext Markup Language (HTML), which is the foundational language used for structuring and presenting content on the World Wide Web</dd>
+            <dt>CSS</dt>
+            <dd>Stands for Cascading Style Sheets. It is a stylesheet language used to describe the presentation of a document written in a markup language, most commonly HTML. </dd>
+            <dt>JavaScript</dt>
+            <dd>
+                Is a high-level, interpreted programming language that is primarily used to create and control dynamic website content, enabling interactive features such as animations, 
+                form validation, and real-time updates.
+            </dd>
+        </dl>
+        <h2>Advanced Text Features</h2>
+        <h3>Blockquote Tag</h3>
+        <p>
+            <strong><u>&lt;blockquote&gt;</u></strong> tag is used to <em>wrap</em> a section of block level content whenever it's <em>quoted</em> from somewhere else. 
+            <strong><u>Cite</u></strong> attribute specifies the <em>source</em> of the quote. Use case example can be found below.
+        </p>
+        <p>From <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Advanced_text_features#blockquotes" title="Link to MDN Dev Page"><cite>MDN Website</cite></a>:</p>
+        <blockquote cite="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Advanced_text_features#:~:text=If%20a%20section,blockquote%3E%20element%20page%3A">
+            <p>
+                If a section of block level content (be it a paragraph, multiple paragraphs, a list, etc.) is quoted from somewhere else, you should wrap it inside a &lt;blockquote&gt; element to 
+                signify this, and include a URL pointing to the source of the quote inside a cite attribute. For example, the following markup is taken from the MDN &lt;blockquote&gt; element page:
+            </p>
+        </blockquote>
+
+        <h3>Inline Quotations</h3>
+        <p>Work in much the same way(<em>syntactically</em>) as blockquote, except a <strong><u>&lt;q&gt;</u></strong> tag is used.</p>
+        <p>The below quote is from <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/q"><cite>MDN Website:</cite></a></p>
+        <ul>
+            <li>
+                <!-- Note: No tag element is used inside <q>. Since the quote is inline no block tag is needed.-->
+                <q cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/q">
+                    The <strong>&lt;q&gt;</strong> HTML element indicates that the enclosed text is a short inline quotation
+                </q>
+            </li>
+        </ul>
+        <h3>Abbreviations</h3>
+        <p>
+            <strong><u>&lt;abbr&gt;</u></strong> tag is used to <em>wrap</em> around an <em>abbreviated</em> word or <em>Acronym</em>. 
+            When used it's best to provide the full term in plain text after the abbreviation if possible, if not use the <strong><u>title</u></strong> attribute to provide the full term.
+        </p>
+        <p>Example: (<em>the abbreviations are underlined below for easier distinction</em>)</p>
+        <ul>
+            <li>With full term provided in text: We use <abbr><u>HTML</u></abbr>, Hyper Text Markup Language, to structure our web documents.</li>
+            <li>With full term provided as title: I think <abrr title="Reverend"><u>Rev</u></abrr> Green did it in the kitchen with the chainsaw.</li>
+        </ul>
+
+        <h3>Marking up contact details</h3>
+        <p>The <strong><u>&lt;address&gt;</u></strong> tag <em>wraps</em> around your contact details, which can be used to mark them up.</p>
+        <p>Example:</p>
+        <address>
+            Matthew Mwangi<br/>
+            1234 Some Street<br/>
+            City, State, 12345<br/>
+            <ul>
+                <li>Email: JohnDoe@gmail.com</li>
+                <li>Phone: 123-456-7890</li>
+            </ul>
+        </address>
+
+        <h3>Superscripts and Subscripts</h3>
+        <p>
+            <strong><u>&lt;sup&gt;</u></strong> for superscripts and <strong><u>&lt;sub&gt;</u></strong> for subscripts.
+            Example: The chemical formula for water is H<sub>2</sub>O and Einstein's famous equation is E=mc<sup>2</sup>.
+        </p>
+
+        <h3>Representing Computer Code</h3>
+        <dl>
+            <dt><strong><code>&lt;code&gt;</code></strong></dt>
+            <dd>
+                Used for marking up <em>generic</em> pieces of computer code. Example is shown below.
+                <p>To print something to console in <b>C</b> you can use the <code>printf(const char *fmt_string, ...)</code> function.</p>
+            </dd>
+            <dt><strong><code>&lt;pre&gt;</code></strong></dt>
+            <dd>
+                Used for marking up <em>code blocks</em> since it retains whitespaces. Example is shown below.
+                <pre>
+                    #include&lt;stdio.h&gt;
+                    int main(){
+                        printf("Hello, World!");
+                        return 0;
+                    }
+                </pre>
+            </dd>
+            <dt><strong><code>&lt;var&gt;</code></strong></dt>
+            <dd>
+                Used to markup variable names <em>specifically</em>. <code>const char* <var>text</var> = "Hello, World!";</code> (<code>&lt;var&gt;</code> used on variable name <em>text</em>)
+            </dd>
+            <dt><strong><code>&lt;kbd&gt;</code></strong></dt>
+            <dd>
+                Used to markup <em>keyboard and other forms of input</em> to the computer/program.
+                <p>Example of <code>&lt;kbd&gt;</code> use to markup chrome shortcut keys.</p>
+                <ul>
+                    <li>Close Tab: <kbd>Ctrl</kbd> + <kbd>W</kbd></li>
+                    <li>Show Next Tab: <kbd>Ctrl</kbd> + <kbd>Tab</kbd></li>
+                    <li>Show Previous Tab: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd></li>
+                    <li>New Tab: <kbd>Ctrl</kbd> + <kbd>T</kbd></li>
+                    <li>re-open closed Tabs: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd></li>
+                </ul>
+            </dd>
+            <dt><strong><code>&lt;samp&gt;</code></strong></dt>
+            <dd>
+                Used to markup the <em>output</em> of a computer program. Example of use is shown below.
+                <pre><samp>
+                    PS C:\Users\Some_User\Desktop> <kbd>make build</kbd>
+                    Build succeeded.
+                    PS C:\Users\Some_User\Desktop> <kbd>hello_world.exe</kbd>
+                    Hello, World!
+                </samp></pre>
+            </dd>
+        </dl>
+
+        <h3 id="Times-and-dates">Times and dates</h3>
+        <p>
+            The <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/time" title="Link to reference"><code>&lt;time&gt;</code></a> tag is used to markup 
+            <em>dates and time</em> into machine-readable format. <code><u>datetime</u></code> attribute is used to specify the <em>machine-readable</em> equivalent of the expressed time.<br/>
+            Use case Example: 
+            <code>&lt;time datetime="02-21-2002"&gt;21<sup>st</sup> February 2002&lt;/time&gt;</code> <em>(02-21-2002 is the machine-readable equivalent of 21<sup>st</sup> February 2002)</em>
+        </p>
+
+        <h3>Structuring HTML</h3>
+        <p>Webpages tend to share similar standard components, <em>header</em>, <em>navigation bar</em>, <em>main content</em>, <em>sidebar</em> and <em>footer</em>.</p>
+        <dl>
+            <dt>Header</dt>
+            <dd>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents#header">
+                    Usually a big strip across the top with a big heading, logo, and perhaps a tagline. This usually stays the same from one page of a website to another.
+                </blockquote>
+            </dd>
+            <dt>Navigation Bar</dt>
+            <dd>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents#navigation_bar">
+                    Links to the site's main sections; usually represented by menu buttons, links, or tabs. 
+                    Like the header, this content usually remains consistent from one webpage to another — having inconsistent navigation on your website will just lead to confused, frustrated users. 
+                    Many web designers consider the navigation bar to be part of the header rather than an individual component, but that's not a requirement; 
+                    in fact, some also argue that having the two separate is better for accessibility, as screen readers can read the two features better if they are separate.
+                </blockquote>
+            </dd>
+            <dt>Main Content</dt>
+            <dd>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents#main_content">
+                    A big area in the center that contains most of the unique content of a given webpage, for example, the video you want to watch, or the main story you're reading, or the map you want to view, 
+                    or the news headlines, etc. This is the one part of the website that definitely will vary from page to page!
+                </blockquote>
+            </dd>
+            <dt>Sidebar</dt>
+            <dd>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents#sidebar">
+                    Some peripheral info, links, quotes, ads, etc. Usually, this is contextual to what is contained in the main content 
+                    (for example on a news article page, the sidebar might contain the author's bio, or links to related articles) but there are also cases where you'll find some recurring elements like a 
+                    secondary navigation system.
+                </blockquote>
+            </dd>
+            <dt>Footer</dt>
+            <dd>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents#footer">
+                    A strip across the bottom of the page that generally contains fine print, copyright notices, or contact info. It's a place to put common information (like the header) but usually, 
+                    that information is not critical or secondary to the website itself. The footer is also sometimes used for SEO purposes, by providing links for quick access to popular content.
+                </blockquote>
+            </dd>
+        </dl>
+        <p>Listed below are the <Abbr title="Hyper Text Markup Language">HTML</Abbr> provided tags that can be used to represent such sections</p>
+        <ul>
+            <li>
+                Header: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/header"><code>&lt;header&gt;</code></a>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/header">
+                    The <code>&lt;header&gt;</code> HTML element represents introductory content, typically a group of introductory or navigational aids.
+                    When not nested within sectioning content, <code>&lt;main&gt;</code>, or an element with the same ARIA role as these elements' implicit ARIA role, then 
+                    the <code>&lt;header&gt;</code> element has an identical meaning to the site-wide banner landmark role. It define a global site header, which usually includes
+                    a logo, company name, search feature, and possibly the global navigation or a slogan. It is generally located at the top of the page.
+                    Otherwise, when nested within said elements, it loses its landmark status and represents a group of introductory or navigational aids for the surrounding section. 
+                    It usually contains the surrounding section's heading (an h1 – h6 element) and optional subheading, but this is not required.
+                </blockquote>
+            </li>
+            <li>
+                Navigation Bar: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/nav"><code>&lt;nav&gt;</code></a>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/nav">
+                    The <code>&lt;nav&gt;</code> HTML element represents a section of a page whose purpose is to provide navigation links, either within the current document or to other documents.
+                    Usage notes:
+                    <ul>
+                        <li>
+                            It's not necessary for all links to be contained in a <code>&lt;nav&gt;</code> element. <code>&lt;nav&gt;</code> is intended only for a major block of navigation links;
+                            typically the <footer> element often has a list of links that don't need to be in a <code>&lt;nav&gt;</code> element.
+                        </li>
+                        <li>
+                            A document may have several <code>&lt;nav&gt;</code> elements, for example, one for site navigation and one for intra-page navigation. 
+                            <code><u>aria-labelledby</u></code> can be used in such case to promote accessibility, see example.
+                        </li>
+                        <li>
+                            User agents, such as screen readers targeting disabled users, can use this element to determine whether to omit the initial rendering of navigation-only content.
+                        </li>
+                    </ul>
+                </blockquote>
+            </li>
+            <li>
+                Main Content: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/main"><code>&lt;main&gt;</code></a>, with various content subsections represented by;
+                <ul>
+                    <li>
+                        Article: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article"><code>&lt;article&gt;</code></a>
+                        <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article">
+                            The <code>&lt;article&gt;</code> HTML element represents a self-contained composition in a document, page, application, or site, which is intended to be independently 
+                            distributable or reusable (e.g., in syndication). Examples include: a forum post, a magazine or newspaper article, or a blog entry, a product card, a user-submitted 
+                            comment, an interactive widget or gadget, or any other independent item of content.
+                        </blockquote>
+                    </li>
+                    <li>
+                        Section: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/section"><code>&lt;section&gt;</code></a>
+                        <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/section">
+                            The <code>&lt;section&gt;</code> HTML element represents a generic standalone section of a document, which doesn't have a more specific semantic element to represent it. 
+                            Sections should always have a heading, with very few exceptions. Should only be used if there isn't a more specific element to represent it.
+                        </blockquote>
+                    </li>
+                    <li>
+                        Div: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/div"><code>&lt;div&gt;</code></a>
+                        <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/div">
+                            The <code>&lt;div&gt;</code> HTML element is the generic container for flow content. It has no effect on the content or layout until styled in some way using CSS 
+                            (e.g., styling is directly applied to it, or some kind of layout model like Flexbox is applied to its parent element). As a "pure" container, the 
+                            <code>&lt;div&gt;</code> element does not inherently represent anything. Instead, it's used to group content so it can be easily styled using the class or id attributes,
+                            marking a section of a document as being written in a different language (using the lang attribute), and so on.
+                        </blockquote>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                Sidebar: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/aside"><code>&lt;aside&gt;</code></a>; often placed inside 
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/main"><code>&lt;main&gt;</code></a>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/aside">
+                    The <code>&lt;aside&gt;</code> HTML element represents a portion of a document whose content is only indirectly related to the document's main content. 
+                    Asides are frequently presented as sidebars or call-out boxes.
+                </blockquote>
+            </li>
+            <li>
+                Footer: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/footer"><code>&lt;footer&gt;</code></a>
+                <blockquote cite="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/footer">
+                   The <code>&lt;footer&gt;</code> HTML element represents a footer for its nearest ancestor sectioning content or sectioning root element. 
+                   A <code>&lt;footer&gt;</code> typically contains information about the author of the section, copyright data or links to related documents. 
+                </blockquote>
+            </li>
+        </ul>
+
+        <h3>None-semantic wrappers</h3>
+        <p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/div"><code>&lt;div&gt;</code></a> and 
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/span"><code>&lt;span&gt;</code></a> HTML tags are used for situations where an ideal semantic element to
+            wrap content isn't found or when trying to apply some <abbr title="Cascading Styling Sheet">CSS</abbr> or Javascript to a block of elements. This tags have no semantic meaning. 
+            The <code><u>class</u></code> attribute is often used with these tags to apply a kind of label for them so that they can be easily targeted with CSS or Javascript.
+        </p>
+        <p>
+            Note: <code>&lt;div&gt;</code> is a <em>block-level element</em> while <code>&lt;span&gt;</code> is an <em>inline element</em>;
+            <ul>
+                <li><strong>Block Element</strong> - always starts on a new line and the element always takes up the full width available</li>
+                <li><strong>Inline Element</strong> - doesn't start on a new line and the element only takes up as much space as needed.</li>
+            </ul>
+        </p>
+        <article>
+            <h3> Line Breaks and Horizontal Rules</h3>
+            <p>
+                <a href=""><code>&lt;br&gt;</code></a>, creates a line break in a paragraph.<br/>
+                <a href=""><code>&lt;hr&gt;</code></a>, creates a thematic change in the text (such a change in topic or scene). Visually it just looks like a horizontal line.
+            </p>
+        </article>
+        <aside>
+            <h3>Structuring a basic website</h3>
+            <p>
+                Advice for how to structure a website from <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents#structuring_a_basic_website">MDN Website</a>
+            </p>
+        </aside>
+
+        <article>
+            <h3>Creating Links</h3> 
+            <p>
+                Almost any web content can be converted to a link so that when clicked or otherwise activated the browser goes to another web adress(<abbr title="Uniform Resource Locator">URL</abbr>). 
+                A basic link is created by wrapping text or other content inside a <strong><code>&lt;a&gt;</code></strong> tag and using a <strong><code><abbr title="Hypertext Reference">href</abbr></code></strong>
+                attribute to specify the web address. A <strong><code>title</code></strong> attribute can  be used to provide supporting information about the link.
+            </p>
+            <blockquote cite="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links#:~:text=Play-,Note,-%3A%20A%20link">
+                <strong>Note</strong>: A link title is only revealed on mouse hover, which means that people relying on keyboard controls or touchscreens to navigate web pages will have difficulty accessing 
+                title information. If a title's information is truly important to the usability of the page, then you should present it in a manner that will be accessible to all users, 
+                for example by putting it in the regular text.
+            </blockquote>
+            <h4>Document Fragments</h4>
+            <p>
+                It is possible to link to parts of a HTML document,known as <strong><em>document fragment</em></strong>. To do this you first have to assign a <em>id</em> to the tag you want 
+                to link to using the <code><strong>id</strong></code> attribute. To link to the id'd tag, use the hashtag/pound symbol (<strong>#</strong>) followed by the id name given. If 
+                referencing a tag in a different HTML document, include the URL before the hashtag/pound symbol. As an example the code below is used to link to the
+                <a href="#Times-and-dates">Times and dates</a> article above.  
+            </p>
+            <pre>
+                &lt;article&gt;
+                &lt;h3 id=&quot;Times-and-dates&quot;&gt;Times and dates&lt;/h3&gt;
+                ...
+                &lt;/article&gt;
+                &lt;article&gt;
+                    ...
+                    &lt;p&gt;&lt;a href=&quot;#Times-and-dates&quot;&gt;Times and dates&lt;/a&gt;&lt;/p&gt;
+                &lt;/article&gt;
+            </pre>
+
+            <h4>Linking to non-HTML resources</h4>
+            <blockquote cite = "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links#linking_to_non-html_resources_%E2%80%94_leave_clear_signposts">
+                When linking to a resource that will not be opened in the current page as a "normal navigation", you should add clear wording to the link text about what is going to happen. 
+                For example, if you're downloading or streaming a resource, or if the link is going to open a popup or perform some other potentially unexpected effect, this should be stated 
+                in the text. This is important for users on low bandwidth connections, who might want to avoid downloading assets of multiple megabytes. It also helps to set up expectations 
+                for screen reader users, who may not be aware of what's happening otherwise.
+            </blockquote>
+            <p>Some examples of texts that can be used to indicate non-HTML resources:</p>
+            <pre>
+                &lt;p&gt;
+                    &lt;a href=&quot;/large-report.pdf&quot; download&gt;
+                        Download the sales report (PDF, 10MB)
+                    &lt;/a&gt;
+                &lt;/p&gt;
+
+                &lt;p&gt;
+                &lt;a href=&quot;https://www.example.com/video-stream/&quot; target=&quot;_blank&quot;&gt;
+                    Watch the video (stream opens in separate tab, HD quality)
+                &lt;/a&gt;
+                &lt;/p&gt;
+            </pre>
+            <p>
+                When linking to a resource that's to be downloaded rather than opened in the browser, use the <code><u>download</u></code> attribute. Optionally you can provide a string to the 
+                attribute that would serve as the save filename of the download.
+            </p>
+            <pre>
+                &lt;a
+                    href=&quot;https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US&quot;
+                    download=&quot;firefox-latest-64bit-installer.exe&quot;&gt;
+                    Download Latest Firefox for Windows (64-bit) (English, US)
+                &lt;/a&gt;
+            </pre>
+            <p>
+                The <code><strong>target="_blank"</strong></code> attribute is used on a link to specify to the browser that the link should be opened on a new tab. Example 
+                <a href="https://www.google.com/" target="_blank" title="Google link">Got to Google (opens in a new tab)</a>
+            </p>
+
+            <h4>Email Links</h4>
+            <p>
+                It is possible to create links and or buttons that when clicked open an outgoing email message rather than linking to a resource or webpage. This is done by using the 
+                <code>&lt;a&gt;</code> tag and the <em>mailto:</em> URL scheme in the <code>href</code> attribute. Example code is shown below.
+            </p>
+            <pre>
+                    &lt;a href=&quot;mailto:some_address@mozilla.org&quot;&gt;Send us an email!&lt;/a&gt;
+            </pre>
+            <p>The following is the output: <a href="mailto:some_address@mozilla.org" title="some_address@mozilla.org">Send us an email!</a></p>
+            <p>
+                In addition to the email address, we can provide additional information like the cc, bcc, subject and body of the email message directly in the URL. Each field and its value
+                is specified as a query term. Example code is shown below.
+            </p>
+            <pre>
+                &lt;a
+                    href=&quot;mailto:some_address@mozilla.org?cc=name2@rapidtables.com&bcc=name3@rapidtables.com&subject=The%20subject%20of%20the%20email&body=The%20body%20of%20the%20email&quot;>
+                    Send mail with cc, bcc, subject and body
+                &lt;/a&gt;
+            </pre>
+            <blockquote cite="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links#specifying_details">
+                <strong>Note</strong> The values of each field must be URL-encoded with non-printing characters (invisible characters like tabs, carriage returns, and page breaks) and spaces percent-escaped. 
+                Also, note the use of the question mark (?) to separate the main URL from the field values, and ampersands (&) to separate each field in the mailto: URL. This is standard URL query notation. 
+                Read <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Sending_and_retrieving_form_data#the_get_method">The GET method</a> to understand what URL query 
+                notation is more commonly used for.
+            </blockquote>
+        </article>
+    </body>
+</html>
